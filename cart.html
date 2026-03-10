@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>Cart - Nizamabad Farms</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg"/>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet"/>
+  <script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: { primary: "#37ec13", "background-light": "#f6f8f6", "background-dark": "#132210" },
+          fontFamily: { display: ["Inter", "sans-serif"] },
+          borderRadius: { DEFAULT: "0.5rem", lg: "1rem", xl: "1.5rem", full: "9999px" },
+        },
+      },
+    };
+  </script>
+  <link rel="stylesheet" href="css/menu.css"/>
+  <style>.glass-card { background: rgba(255,255,255,0.7); backdrop-filter: blur(12px); border: 1px solid rgba(255,255,255,0.3); } body { min-height: max(884px, 100dvh); }</style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 min-h-screen">
+  <div class="max-w-[428px] mx-auto min-h-screen flex flex-col">
+    <nav class="sticky top-0 z-50 flex items-center bg-background-light/80 backdrop-blur-md p-4 justify-between border-b border-primary/10">
+      <button onclick="history.back()" class="flex size-10 items-center justify-center rounded-full bg-white/50 shadow-sm"><span class="material-symbols-outlined">arrow_back</span></button>
+      <h1 class="text-lg font-bold">Cart</h1>
+      <div class="w-10"></div>
+    </nav>
+
+    <main class="flex-1 px-4 py-6 pb-32">
+      <!-- Empty cart -->
+      <div class="glass-card rounded-xl p-8 text-center mb-6">
+        <div class="w-20 h-20 rounded-full bg-primary/20 flex items-center justify-center mx-auto mb-4">
+          <span class="material-symbols-outlined text-primary text-4xl">shopping_cart</span>
+        </div>
+        <h2 class="text-xl font-bold mb-2">Your cart is empty</h2>
+        <p class="text-slate-500 text-sm mb-6">Add farm-fresh produce from our farmer forms. Harvest to home in 24 hours.</p>
+        <a href="products.html" class="inline-flex items-center gap-2 bg-primary text-slate-900 px-6 py-3 rounded-full font-bold shadow-lg shadow-primary/20">
+          <span class="material-symbols-outlined">storefront</span> Start shopping
+        </a>
+      </div>
+
+      <!-- Delivery info -->
+      <div class="glass-card rounded-xl p-6 mb-6">
+        <h3 class="font-bold mb-3 flex items-center gap-2">
+          <span class="material-symbols-outlined text-primary">local_shipping</span>
+          Delivery info
+        </h3>
+        <ul class="text-sm text-slate-600 space-y-2">
+          <li>• <strong>Harvest to Home in 24 hours</strong></li>
+          <li>• Direct from farmer forms — no middlemen</li>
+          <li>• Fresh, organic produce guaranteed</li>
+        </ul>
+      </div>
+
+      <!-- Why shop with us -->
+      <div class="glass-card rounded-xl p-6">
+        <h3 class="font-bold mb-3 flex items-center gap-2">
+          <span class="material-symbols-outlined text-primary">eco</span>
+          Why Nizamabad Farms
+        </h3>
+        <p class="text-sm text-slate-600 mb-4">Every product is sourced directly from trusted local farmers. Zero-middleman delivery means fresher produce at fair prices.</p>
+        <a href="index.html" class="text-primary font-semibold text-sm">Learn more →</a>
+      </div>
+    </main>
+
+    <div class="fixed bottom-4 left-4 right-4 z-50 max-w-[428px] mx-auto px-4">
+      <div class="glass-card flex items-center justify-around h-16 rounded-full px-6 shadow-2xl border border-white/40">
+        <a href="index.html" class="flex flex-col items-center gap-0.5 text-slate-400"><span class="material-symbols-outlined">home</span><p class="text-[10px]">Home</p></a>
+        <a href="products.html" class="flex flex-col items-center gap-0.5 text-slate-400"><span class="material-symbols-outlined">storefront</span><p class="text-[10px]">Shop</p></a>
+        <a href="qr.html" class="relative -top-6 flex size-14 items-center justify-center rounded-full bg-primary text-slate-900 shadow-lg"><span class="material-symbols-outlined text-3xl">qr_code_scanner</span></a>
+        <a href="favorites.html" class="flex flex-col items-center gap-0.5 text-slate-400"><span class="material-symbols-outlined">loyalty</span><p class="text-[10px]">Rewards</p></a>
+        <a href="profile.html" class="flex flex-col items-center gap-0.5 text-slate-400"><span class="material-symbols-outlined">person</span><p class="text-[10px]">Profile</p></a>
+      </div>
+    </div>
+  </div>
+  <script src="js/app.js"></script>
+</body>
+</html>

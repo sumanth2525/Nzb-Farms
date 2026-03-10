@@ -1,0 +1,9 @@
+/* Menu overlay & drawer active states */
+#menuOverlay.active {
+  opacity: 1;
+  visibility: visible;
+}
+
+#menuDrawer.active {
+  transform: translateX(0);
+}

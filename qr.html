@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Scan to open on mobile</title>
+  <style>
+    body {
+      font-family: system-ui, sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      margin: 0;
+      padding: 24px;
+      background: linear-gradient(135deg, #166534 0%, #22c55e 100%);
+      color: white;
+      text-align: center;
+    }
+    .card {
+      background: white;
+      color: #1f2937;
+      padding: 32px;
+      border-radius: 24px;
+      box-shadow: 0 20px 60px rgba(0,0,0,0.2);
+    }
+    h1 { font-size: 1.25rem; margin-bottom: 8px; }
+    p { color: #6b7280; margin-bottom: 24px; font-size: 0.9rem; }
+    img { display: block; margin: 0 auto 20px; border-radius: 12px; }
+    .url { 
+      font-family: monospace; 
+      font-size: 1rem; 
+      padding: 12px 16px; 
+      background: #f3f4f6; 
+      border-radius: 8px; 
+      word-break: break-all;
+    }
+    .note { font-size: 0.8rem; color: #9ca3af; margin-top: 16px; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Open Nizamabad Farms on your phone</h1>
+    <p>Scan this QR code with your phone camera</p>
+    <img id="qr" src="" alt="QR Code" width="240" height="240">
+    <div class="url" id="url"></div>
+    <p class="note">Phone must be on the same Wi‑Fi network</p>
+  </div>
+
+  <script>
+    const url = 'http://' + window.location.hostname + ':' + window.location.port;
+    document.getElementById('url').textContent = url;
+    document.getElementById('qr').src = 'https://api.qrserver.com/v1/create-qr-code/?size=240x240&data=' + encodeURIComponent(url);
+  </script>
+</body>
+</html>

@@ -1,0 +1,351 @@
+/* Nizamabad Farms - Farm Fresh Produce */
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap');
+
+:root {
+  --green-bright: #2d8a3e;
+  --green-vibrant: #22c55e;
+  --green-dark: #166534;
+  --green-light: #dcfce7;
+  --white: #fafafa;
+  --gray-50: #f9fafb;
+  --gray-100: #f3f4f6;
+  --gray-200: #e5e7eb;
+  --gray-300: #d1d5db;
+  --gray-500: #6b7280;
+  --gray-600: #4b5563;
+  --gray-800: #1f2937;
+  --black: #111827;
+  --red-accent: #dc2626;
+  --amber-tag: #f59e0b;
+  --shadow-sm: 0 1px 3px rgba(0,0,0,0.08);
+  --shadow-md: 0 4px 12px rgba(0,0,0,0.08);
+  --shadow-lg: 0 10px 25px rgba(0,0,0,0.1);
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'DM Sans', system-ui, -apple-system, sans-serif;
+  background: linear-gradient(135deg, #166534 0%, #22c55e 100%);
+  min-height: 100vh;
+  color: var(--gray-800);
+  font-size: 15px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+.app-frame {
+  max-width: 428px;
+  min-height: 100vh;
+  margin: 0 auto;
+  background: var(--white);
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  box-shadow: var(--shadow-lg);
+  position: relative;
+}
+
+/* Header */
+.page-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px 20px;
+  background: var(--white);
+}
+
+.page-header .back-btn,
+.page-header .icon-btn {
+  width: 44px;
+  height: 44px;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  font-size: 1.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--gray-800);
+  border-radius: var(--radius-sm);
+  transition: background 0.2s;
+}
+
+.page-header .back-btn:hover,
+.page-header .icon-btn:hover {
+  background: var(--gray-100);
+}
+
+.page-header h1 {
+  font-size: 1.125rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+/* Logo */
+.logo-link,
+.header-logo-link,
+.product-header-logo {
+  display: flex;
+  align-items: center;
+}
+
+.header-logo {
+  height: 30px;
+  width: auto;
+  display: block;
+}
+
+.header-logo-small {
+  height: 26px;
+  width: auto;
+  display: block;
+}
+
+.product-header-logo {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  top: 18px;
+}
+
+.header-logo-light img {
+  filter: brightness(0.2);
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Buttons */
+.btn {
+  border: none;
+  cursor: pointer;
+  font-family: inherit;
+  border-radius: var(--radius-sm);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  transition: all 0.2s;
+}
+
+.btn:active { opacity: 0.95; }
+
+.btn-primary {
+  background: var(--green-vibrant);
+  color: white;
+  font-weight: 600;
+}
+
+.btn-primary:hover {
+  background: var(--green-dark);
+}
+
+.btn-ghost {
+  background: var(--gray-100);
+  color: var(--gray-800);
+}
+
+/* Bootstrap Icons in nav */
+.nav-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  background: none;
+  border: none;
+  text-decoration: none;
+  color: var(--gray-500);
+  font-size: 0.6875rem;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+.nav-item:hover {
+  color: var(--gray-800);
+}
+
+.nav-item.active {
+  color: var(--green-vibrant);
+}
+
+.nav-item .bi {
+  font-size: 1.375rem;
+}
+
+/* Bottom nav */
+.bottom-nav {
+  position: fixed;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100%;
+  max-width: 428px;
+  background: var(--white);
+  border-radius: var(--radius-lg) var(--radius-lg) 0 0;
+  box-shadow: 0 -4px 24px rgba(0,0,0,0.06);
+  display: flex;
+  justify-content: space-around;
+  padding: 14px 16px calc(14px + env(safe-area-inset-bottom));
+  z-index: 100;
+}
+
+.page-content {
+  padding-bottom: 95px;
+}
+
+/* Menu button */
+.menu-btn {
+  width: 44px;
+  height: 44px;
+  border: none;
+  background: transparent;
+  font-size: 1.5rem;
+  cursor: pointer;
+  color: var(--gray-800);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  border-radius: var(--radius-sm);
+  transition: background 0.2s;
+}
+
+.menu-btn:hover {
+  background: var(--gray-100);
+}
+
+/* Slide-out menu */
+.menu-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.35);
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.25s, visibility 0.25s;
+  z-index: 200;
+}
+
+.menu-overlay.active {
+  opacity: 1;
+  visibility: visible;
+}
+
+.menu-drawer {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 300px;
+  max-width: 85vw;
+  height: 100vh;
+  background: var(--white);
+  box-shadow: 8px 0 32px rgba(0,0,0,0.12);
+  transform: translateX(-100%);
+  transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  z-index: 201;
+  padding: 28px 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.menu-drawer.active {
+  transform: translateX(0);
+}
+
+.menu-close {
+  position: absolute;
+  top: 18px;
+  right: 18px;
+  width: 44px;
+  height: 44px;
+  border: none;
+  background: transparent;
+  font-size: 1.25rem;
+  cursor: pointer;
+  color: var(--gray-600);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-sm);
+}
+
+.menu-close:hover {
+  background: var(--gray-100);
+}
+
+.menu-item {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 16px 24px;
+  color: var(--gray-800);
+  text-decoration: none;
+  font-size: 1rem;
+  font-weight: 500;
+  transition: background 0.2s;
+}
+
+.menu-item:hover {
+  background: var(--gray-50);
+}
+
+.menu-item .bi {
+  font-size: 1.25rem;
+  width: 24px;
+  text-align: center;
+  color: var(--gray-600);
+}
+
+.menu-item-instagram {
+  margin-top: auto;
+  padding-top: 24px;
+  border-top: 1px solid var(--gray-200);
+  color: var(--green-vibrant);
+}
+
+.menu-item-instagram .bi {
+  color: var(--green-vibrant);
+}
+
+/* Placeholder section */
+.placeholder-section {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 48px 24px;
+  text-align: center;
+}
+
+.placeholder-icon {
+  font-size: 3.5rem;
+  color: var(--gray-300);
+  margin-bottom: 20px;
+}
+
+.placeholder-icon .bi {
+  font-size: inherit;
+}
+
+.placeholder-section h2 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.placeholder-section p {
+  color: var(--gray-500);
+  margin-bottom: 28px;
+  font-size: 0.9375rem;
+}

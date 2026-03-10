@@ -1,0 +1,71 @@
+/* Products / Categories page */
+.products-header {
+  position: relative;
+}
+
+.products-header h1 {
+  flex: 1;
+  text-align: center;
+}
+
+.products-header .header-right {
+  position: absolute;
+  right: 0;
+}
+
+.products-content {
+  padding: 24px 20px 48px;
+}
+
+.categories-intro {
+  font-size: 0.875rem;
+  color: var(--gray-500);
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.categories-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.category-card {
+  background: var(--white);
+  border-radius: var(--radius-lg);
+  padding: 24px 14px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  text-decoration: none;
+  color: var(--gray-800);
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--gray-200);
+  transition: all 0.2s;
+}
+
+.category-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--green-light);
+}
+
+.category-icon-circle {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  background: var(--circle-bg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2rem;
+  color: var(--gray-700);
+}
+
+.category-label {
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--gray-600);
+  text-align: center;
+}

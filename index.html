@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>Nizamabad Farms - Farm to Doorstep</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg"/>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,1,0" rel="stylesheet"/>
+  <link rel="stylesheet" href="css/menu.css"/>
+  <script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            primary: "#37ec13",
+            "background-light": "#f6f8f6",
+            "background-dark": "#132210",
+          },
+          fontFamily: {
+            display: ["Inter", "sans-serif"],
+          },
+          borderRadius: { DEFAULT: "0.5rem", lg: "1rem", xl: "1.5rem", full: "9999px" },
+        },
+      },
+    };
+  </script>
+  <style>
+    .glass-card {
+      background: rgba(255, 255, 255, 0.7);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.05), 0 10px 10px -5px rgba(0, 0, 0, 0.02);
+    }
+    .soft-3d-shadow {
+      box-shadow: 20px 20px 60px #d9dbd9, -20px -20px 60px #ffffff;
+    }
+    .floating-element {
+      filter: drop-shadow(0 25px 25px rgb(0 0 0 / 0.15));
+    }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    body { min-height: max(884px, 100dvh); }
+    .material-symbols-outlined { font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24; }
+  </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 min-h-screen">
+  <div class="relative flex min-h-screen w-full max-w-[428px] mx-auto flex-col overflow-x-hidden bg-background-light dark:bg-background-dark">
+    <!-- Header Nav -->
+    <nav class="sticky top-0 z-50 flex items-center bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md p-4 justify-between border-b border-primary/10">
+      <button id="menuBtn" class="text-slate-900 dark:text-slate-100 flex size-10 items-center justify-center rounded-full bg-white/50 dark:bg-white/10 shadow-sm" aria-label="Menu">
+        <span class="material-symbols-outlined">menu</span>
+      </button>
+      <a href="index.html" class="flex flex-col items-center">
+        <h2 class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight tracking-tight">Nizamabad Farms</h2>
+        <span class="text-[10px] uppercase tracking-widest text-primary font-bold">Farm to Doorstep</span>
+      </a>
+      <a href="cart.html" class="relative flex size-10 items-center justify-center rounded-full bg-white/50 dark:bg-white/10 shadow-sm">
+        <span class="material-symbols-outlined text-slate-900 dark:text-slate-100">shopping_cart</span>
+        <span class="absolute top-1 right-1 flex h-4 w-4 items-center justify-center rounded-full bg-primary text-[10px] font-bold text-slate-900">3</span>
+      </a>
+    </nav>
+
+    <!-- Hero Section -->
+    <div class="px-4 py-6">
+      <div class="relative overflow-visible @container">
+        <div class="soft-3d-shadow relative bg-gradient-to-br from-primary/20 to-primary/5 rounded-xl min-h-[320px] flex flex-col justify-end p-6 border border-white/40 overflow-hidden">
+          <div class="absolute inset-0 opacity-10 bg-[radial-gradient(circle_at_50%_50%,#37ec13_0%,transparent_100%)]"></div>
+          <div class="relative z-10">
+            <span class="bg-primary text-slate-900 text-[10px] font-bold px-3 py-1 rounded-full uppercase tracking-wider mb-3 inline-block">Direct from Farm</span>
+            <h1 class="text-slate-900 dark:text-slate-100 text-3xl font-extrabold leading-tight">Harvest to Home <br/>in 24 Hours.</h1>
+            <p class="text-slate-700 dark:text-slate-300 mt-2 text-sm">Experience the true taste of nature with zero-middleman delivery.</p>
+            <a href="products.html" class="mt-6 inline-flex items-center gap-2 bg-slate-900 text-white dark:bg-primary dark:text-slate-900 px-6 py-3 rounded-full font-bold text-sm shadow-xl">
+              Explore Now <span class="material-symbols-outlined text-sm">arrow_forward</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Search Bar -->
+    <div class="px-4 py-2">
+      <div class="glass-card flex w-full items-center rounded-xl h-14 px-4 gap-3 border border-white/20">
+        <span class="material-symbols-outlined text-primary">search</span>
+        <input class="flex-1 bg-transparent border-none focus:ring-0 text-slate-900 dark:text-slate-100 placeholder:text-slate-400" placeholder="Search turmeric, grains, honey..." type="text"/>
+        <span class="material-symbols-outlined text-slate-400">tune</span>
+      </div>
+    </div>
+
+    <!-- Categories Slider -->
+    <div class="flex gap-3 p-4 overflow-x-auto no-scrollbar">
+      <a href="products.html" class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-xl bg-primary px-5 text-slate-900 font-bold text-sm shadow-lg shadow-primary/20">
+        <span class="material-symbols-outlined text-sm">grid_view</span> All
+      </a>
+      <a href="products.html?cat=grains" class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-xl glass-card px-5 text-slate-700 dark:text-slate-300 font-medium text-sm">
+        <span class="material-symbols-outlined text-sm">eco</span> Grains
+      </a>
+      <a href="products.html?cat=wellness" class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-xl glass-card px-5 text-slate-700 dark:text-slate-300 font-medium text-sm">
+        <span class="material-symbols-outlined text-sm">medication</span> Wellness
+      </a>
+      <a href="products.html?cat=oil" class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-xl glass-card px-5 text-slate-700 dark:text-slate-300 font-medium text-sm">
+        <span class="material-symbols-outlined text-sm">water_drop</span> Oils
+      </a>
+    </div>
+
+    <!-- Product Grid -->
+    <div class="px-4 py-2">
+      <div class="flex items-center justify-between mb-4">
+        <h3 class="text-lg font-bold">Featured Harvests</h3>
+        <a href="products.html" class="text-primary text-xs font-bold uppercase tracking-wider">See All</a>
+      </div>
+      <div class="grid grid-cols-2 gap-4">
+        <!-- Product 1 -->
+        <a href="product-detail.html?id=2" class="glass-card rounded-xl p-3 flex flex-col gap-3 group block">
+          <div class="relative aspect-square rounded-lg bg-background-light dark:bg-background-dark overflow-visible flex items-center justify-center">
+            <img class="w-4/5 h-4/5 object-contain floating-element transition-transform group-hover:scale-110" alt="Organic honey" src="https://images.unsplash.com/photo-1587049352846-4a222e784d38?w=300&q=80"/>
+            <button type="button" class="absolute top-2 right-2 p-1.5 bg-white/80 dark:bg-black/20 rounded-full text-slate-400 hover:text-red-500 favorite-btn">
+              <span class="material-symbols-outlined text-base">favorite</span>
+            </button>
+          </div>
+          <div>
+            <p class="text-[10px] text-primary font-bold uppercase tracking-widest">Organic</p>
+            <h4 class="font-bold text-sm truncate">Raw Forest Honey</h4>
+            <div class="flex items-center justify-between mt-1">
+              <span class="font-extrabold text-primary">$18.00</span>
+              <button type="button" class="bg-primary/20 p-1 rounded-lg text-primary add-cart-btn">
+                <span class="material-symbols-outlined text-lg">add</span>
+              </button>
+            </div>
+          </div>
+        </a>
+        <!-- Product 2 -->
+        <a href="product-detail.html?id=3" class="glass-card rounded-xl p-3 flex flex-col gap-3 group block">
+          <div class="relative aspect-square rounded-lg bg-background-light dark:bg-background-dark overflow-visible flex items-center justify-center">
+            <img class="w-4/5 h-4/5 object-contain floating-element transition-transform group-hover:scale-110" alt="Organic turmeric" src="https://images.unsplash.com/photo-1599901860904-17e6ed7083a0?w=300&q=80"/>
+            <button type="button" class="absolute top-2 right-2 p-1.5 bg-white/80 dark:bg-black/20 rounded-full text-slate-400 favorite-btn">
+              <span class="material-symbols-outlined text-base">favorite</span>
+            </button>
+          </div>
+          <div>
+            <p class="text-[10px] text-primary font-bold uppercase tracking-widest">Superfood</p>
+            <h4 class="font-bold text-sm truncate">Pure Lakadong Turmeric</h4>
+            <div class="flex items-center justify-between mt-1">
+              <span class="font-extrabold text-primary">$12.50</span>
+              <button type="button" class="bg-primary/20 p-1 rounded-lg text-primary add-cart-btn">
+                <span class="material-symbols-outlined text-lg">add</span>
+              </button>
+            </div>
+          </div>
+        </a>
+        <!-- Product 3 -->
+        <a href="product-detail.html?id=1" class="glass-card rounded-xl p-3 flex flex-col gap-3 group block">
+          <div class="relative aspect-square rounded-lg bg-background-light dark:bg-background-dark overflow-visible flex items-center justify-center">
+            <img class="w-4/5 h-4/5 object-contain floating-element transition-transform group-hover:scale-110" alt="Fresh Peach" src="https://images.unsplash.com/photo-1577234286642-fc512a5f8f11?w=300&q=80"/>
+            <button type="button" class="absolute top-2 right-2 p-1.5 bg-white/80 dark:bg-black/20 rounded-full text-slate-400 favorite-btn">
+              <span class="material-symbols-outlined text-base">favorite</span>
+            </button>
+          </div>
+          <div>
+            <p class="text-[10px] text-primary font-bold uppercase tracking-widest">Farm Fresh</p>
+            <h4 class="font-bold text-sm truncate">Fresh Peach</h4>
+            <div class="flex items-center justify-between mt-1">
+              <span class="font-extrabold text-primary">$10.00</span>
+              <button type="button" class="bg-primary/20 p-1 rounded-lg text-primary add-cart-btn">
+                <span class="material-symbols-outlined text-lg">add</span>
+              </button>
+            </div>
+          </div>
+        </a>
+        <!-- Product 4 -->
+        <a href="product-detail.html?id=2" class="glass-card rounded-xl p-3 flex flex-col gap-3 group block">
+          <div class="relative aspect-square rounded-lg bg-background-light dark:bg-background-dark overflow-visible flex items-center justify-center">
+            <img class="w-4/5 h-4/5 object-contain floating-element transition-transform group-hover:scale-110" alt="Organic Lemons" src="https://images.unsplash.com/photo-1601493700631-2b16ec4b4716?w=300&q=80"/>
+            <button type="button" class="absolute top-2 right-2 p-1.5 bg-white/80 dark:bg-black/20 rounded-full text-slate-400 favorite-btn">
+              <span class="material-symbols-outlined text-base">favorite</span>
+            </button>
+          </div>
+          <div>
+            <p class="text-[10px] text-primary font-bold uppercase tracking-widest">Organic</p>
+            <h4 class="font-bold text-sm truncate">Organic Lemons</h4>
+            <div class="flex items-center justify-between mt-1">
+              <span class="font-extrabold text-primary">$2.22</span>
+              <button type="button" class="bg-primary/20 p-1 rounded-lg text-primary add-cart-btn">
+                <span class="material-symbols-outlined text-lg">add</span>
+              </button>
+            </div>
+          </div>
+        </a>
+      </div>
+    </div>
+
+    <!-- Promotional Banner -->
+    <div class="px-4 py-6">
+      <div class="glass-card rounded-xl p-6 bg-gradient-to-r from-primary/10 to-transparent flex items-center gap-4 relative overflow-hidden">
+        <div class="flex-1 z-10">
+          <h4 class="font-bold text-lg leading-tight">Subscribe & Save 15%</h4>
+          <p class="text-xs text-slate-500 mt-1">Get fresh grains delivered monthly.</p>
+        </div>
+        <button class="bg-primary text-slate-900 px-4 py-2 rounded-lg font-bold text-xs shadow-lg shadow-primary/20 z-10">Join Club</button>
+        <div class="absolute -right-4 -bottom-4 opacity-20">
+          <span class="material-symbols-outlined text-8xl text-primary">potted_plant</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="h-24"></div>
+
+    <!-- Bottom Navigation -->
+    <div class="fixed bottom-4 left-4 right-4 z-50 max-w-[428px] mx-auto px-4">
+      <div class="glass-card flex items-center justify-around h-16 rounded-full px-6 shadow-2xl border border-white/40">
+        <a href="index.html" class="flex flex-col items-center justify-center gap-0.5 text-primary">
+          <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1">home</span>
+          <p class="text-[10px] font-bold">Home</p>
+        </a>
+        <a href="products.html" class="flex flex-col items-center justify-center gap-0.5 text-slate-400 hover:text-slate-600">
+          <span class="material-symbols-outlined">storefront</span>
+          <p class="text-[10px] font-medium">Shop</p>
+        </a>
+        <a href="qr.html" class="relative -top-6 flex size-14 items-center justify-center rounded-full bg-primary text-slate-900 shadow-lg shadow-primary/40 border-4 border-background-light dark:border-background-dark hover:scale-110 active:scale-95 transition-transform">
+          <span class="material-symbols-outlined text-3xl">qr_code_scanner</span>
+        </a>
+        <a href="favorites.html" class="flex flex-col items-center justify-center gap-0.5 text-slate-400 hover:text-slate-600">
+          <span class="material-symbols-outlined">loyalty</span>
+          <p class="text-[10px] font-medium">Rewards</p>
+        </a>
+        <a href="profile.html" class="flex flex-col items-center justify-center gap-0.5 text-slate-400 hover:text-slate-600">
+          <span class="material-symbols-outlined">person</span>
+          <p class="text-[10px] font-medium">Profile</p>
+        </a>
+      </div>
+    </div>
+
+    <!-- Slide-out Menu -->
+    <div id="menuOverlay" class="fixed inset-0 bg-black/35 opacity-0 invisible z-[200] transition-all" aria-hidden="true"></div>
+    <aside id="menuDrawer" class="fixed top-0 left-0 w-[300px] h-full bg-white dark:bg-slate-900 shadow-2xl transform -translate-x-full z-[201] transition-transform duration-300 flex flex-col py-8">
+      <button id="menuClose" class="absolute top-4 right-4 p-2 rounded-lg hover:bg-slate-100" aria-label="Close"><span class="material-symbols-outlined">close</span></button>
+      <a href="index.html" class="flex items-center gap-4 px-6 py-4 text-slate-800 dark:text-slate-200 hover:bg-slate-50">
+        <span class="material-symbols-outlined">home</span> Home
+      </a>
+      <a href="products.html" class="flex items-center gap-4 px-6 py-4 text-slate-800 dark:text-slate-200 hover:bg-slate-50">
+        <span class="material-symbols-outlined">grid_view</span> Categories
+      </a>
+      <a href="profile.html" class="flex items-center gap-4 px-6 py-4 text-slate-800 dark:text-slate-200 hover:bg-slate-50">
+        <span class="material-symbols-outlined">person</span> Profile
+      </a>
+      <a href="favorites.html" class="flex items-center gap-4 px-6 py-4 text-slate-800 dark:text-slate-200 hover:bg-slate-50">
+        <span class="material-symbols-outlined">favorite</span> Favorites
+      </a>
+      <a href="cart.html" class="flex items-center gap-4 px-6 py-4 text-slate-800 dark:text-slate-200 hover:bg-slate-50">
+        <span class="material-symbols-outlined">shopping_cart</span> Cart
+      </a>
+      <a href="https://www.instagram.com/indhur.farms/?hl=en" target="_blank" rel="noopener" class="mt-auto flex items-center gap-4 px-6 py-4 text-primary border-t border-slate-200">
+        <span class="material-symbols-outlined">link</span> Follow on Instagram
+      </a>
+    </aside>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

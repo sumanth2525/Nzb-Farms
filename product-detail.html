@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>Organic Lemons - Nizamabad Farms</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg"/>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,1,0" rel="stylesheet"/>
+  <script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: { primary: "#37ec13", "background-light": "#f6f8f6", "background-dark": "#132210" },
+          fontFamily: { display: ["Inter", "sans-serif"] },
+          borderRadius: { DEFAULT: "0.5rem", lg: "1rem", xl: "1.5rem", full: "9999px" },
+        },
+      },
+    };
+  </script>
+  <link rel="stylesheet" href="css/menu.css"/>
+  <style>
+    .glass-card { background: rgba(255,255,255,0.7); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border: 1px solid rgba(255,255,255,0.3); box-shadow: 0 20px 25px -5px rgba(0,0,0,0.05); }
+    .floating-element { filter: drop-shadow(0 25px 25px rgb(0 0 0 / 0.15)); }
+    body { min-height: max(884px, 100dvh); }
+  </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 min-h-screen">
+  <div class="max-w-[428px] mx-auto min-h-screen flex flex-col">
+    <!-- Product Header -->
+    <header class="relative bg-gradient-to-b from-primary/20 to-primary/5 rounded-b-2xl p-6 pb-12">
+      <div class="flex justify-between items-start">
+        <button onclick="history.back()" class="flex size-10 items-center justify-center rounded-full bg-white/50 shadow-sm"><span class="material-symbols-outlined">arrow_back</span></button>
+        <button id="menuBtn" class="flex size-10 items-center justify-center rounded-full bg-white/50 shadow-sm"><span class="material-symbols-outlined">menu</span></button>
+      </div>
+      <div class="flex justify-center mt-4">
+        <img class="w-48 h-48 object-contain floating-element" src="https://images.unsplash.com/photo-1601493700631-2b16ec4b4716?w=400&q=80" alt="Organic Lemons"/>
+      </div>
+    </header>
+
+    <!-- Product Details -->
+    <main class="flex-1 -mt-8 px-4 pb-28">
+      <div class="glass-card rounded-2xl p-6 border border-white/40">
+        <div class="flex justify-between items-start mb-3">
+          <span class="text-2xl font-bold text-primary">$2.22</span>
+          <button class="favorite-btn p-2 rounded-lg hover:bg-slate-100">
+            <span class="material-symbols-outlined text-slate-500">favorite</span>
+          </button>
+        </div>
+        <span class="inline-block text-[10px] font-bold text-primary bg-primary/20 px-3 py-1 rounded-full uppercase tracking-wider mb-2">Nizamabad Farms · Farm Fresh</span>
+        <h1 class="text-xl font-bold mb-1">Organic Lemons</h1>
+        <p class="text-sm text-slate-500 mb-4">1.50 lbs</p>
+        <div class="flex items-center gap-2 mb-4">
+          <span class="material-symbols-outlined text-amber-400 text-sm" style="font-variation-settings:'FILL'1">star</span>
+          <span class="material-symbols-outlined text-amber-400 text-sm" style="font-variation-settings:'FILL'1">star</span>
+          <span class="material-symbols-outlined text-amber-400 text-sm" style="font-variation-settings:'FILL'1">star</span>
+          <span class="material-symbols-outlined text-amber-400 text-sm" style="font-variation-settings:'FILL'1">star</span>
+          <span class="material-symbols-outlined text-amber-400 text-sm">star_half</span>
+          <span class="font-semibold text-sm">4.5</span>
+          <span class="text-slate-500 text-sm">(89 reviews)</span>
+        </div>
+        <p class="text-sm text-slate-600 mb-6">Sourced directly from farmer forms. Organic lemons are considered the world's finest for juicing. Rich in Vitamin C and antioxidants. <button class="font-bold text-slate-900">more</button></p>
+
+        <!-- Extra info -->
+        <div class="border-t border-slate-100 pt-4 mb-6 space-y-3">
+          <div class="flex items-start gap-3">
+            <span class="material-symbols-outlined text-primary text-xl">local_shipping</span>
+            <div>
+              <p class="font-semibold text-sm">Harvest to Home in 24 Hours</p>
+              <p class="text-xs text-slate-500">Direct from farmer forms, delivered fresh</p>
+            </div>
+          </div>
+          <div class="flex items-start gap-3">
+            <span class="material-symbols-outlined text-primary text-xl">verified</span>
+            <div>
+              <p class="font-semibold text-sm">Organic certified</p>
+              <p class="text-xs text-slate-500">Grown without synthetic pesticides</p>
+            </div>
+          </div>
+          <div class="flex items-start gap-3">
+            <span class="material-symbols-outlined text-primary text-xl">tips_and_updates</span>
+            <div>
+              <p class="font-semibold text-sm">Storage tip</p>
+              <p class="text-xs text-slate-500">Keep in fridge for up to 2 weeks</p>
+            </div>
+          </div>
+        </div>
+        <div class="flex justify-between items-center mb-6">
+          <span class="font-semibold">Quantity</span>
+          <div class="flex items-center rounded-xl overflow-hidden border border-slate-200">
+            <button class="qty-minus flex size-10 items-center justify-center bg-slate-100"><span class="material-symbols-outlined text-lg">remove</span></button>
+            <span class="qty-value w-12 text-center font-semibold">3</span>
+            <button class="qty-plus flex size-10 items-center justify-center bg-primary text-slate-900"><span class="material-symbols-outlined text-lg">add</span></button>
+          </div>
+        </div>
+        <button class="add-to-cart-btn w-full flex items-center justify-center gap-2 bg-primary text-slate-900 py-4 rounded-xl font-bold shadow-lg shadow-primary/20">
+          <span class="material-symbols-outlined">shopping_cart</span> Add to cart
+        </button>
+      </div>
+    </main>
+
+    <!-- Bottom Nav -->
+    <div class="fixed bottom-4 left-4 right-4 z-50 max-w-[428px] mx-auto px-4">
+      <div class="glass-card flex items-center justify-around h-16 rounded-full px-6 shadow-2xl border border-white/40">
+        <a href="index.html" class="flex flex-col items-center gap-0.5 text-slate-400"><span class="material-symbols-outlined">home</span><p class="text-[10px]">Home</p></a>
+        <a href="products.html" class="flex flex-col items-center gap-0.5 text-slate-400"><span class="material-symbols-outlined">storefront</span><p class="text-[10px]">Shop</p></a>
+        <a href="qr.html" class="relative -top-6 flex size-14 items-center justify-center rounded-full bg-primary text-slate-900 shadow-lg"><span class="material-symbols-outlined text-3xl">qr_code_scanner</span></a>
+        <a href="favorites.html" class="flex flex-col items-center gap-0.5 text-slate-400"><span class="material-symbols-outlined">loyalty</span><p class="text-[10px]">Rewards</p></a>
+        <a href="profile.html" class="flex flex-col items-center gap-0.5 text-slate-400"><span class="material-symbols-outlined">person</span><p class="text-[10px]">Profile</p></a>
+      </div>
+    </div>
+
+    <!-- Menu -->
+    <div id="menuOverlay" class="fixed inset-0 bg-black/35 opacity-0 invisible z-[200]"></div>
+    <aside id="menuDrawer" class="fixed top-0 left-0 w-[300px] h-full bg-white dark:bg-slate-900 shadow-2xl -translate-x-full z-[201] transition-transform flex flex-col py-8">
+      <button id="menuClose" class="absolute top-4 right-4 p-2"><span class="material-symbols-outlined">close</span></button>
+      <a href="index.html" class="flex items-center gap-4 px-6 py-4 hover:bg-slate-50">Home</a>
+      <a href="products.html" class="flex items-center gap-4 px-6 py-4 hover:bg-slate-50">Categories</a>
+      <a href="profile.html" class="flex items-center gap-4 px-6 py-4 hover:bg-slate-50">Profile</a>
+      <a href="favorites.html" class="flex items-center gap-4 px-6 py-4 hover:bg-slate-50">Favorites</a>
+      <a href="cart.html" class="flex items-center gap-4 px-6 py-4 hover:bg-slate-50">Cart</a>
+      <a href="https://www.instagram.com/indhur.farms/?hl=en" target="_blank" rel="noopener" class="mt-auto px-6 py-4 text-primary border-t">Instagram</a>
+    </aside>
+  </div>
+
+  <script src="js/app.js"></script>
+  <script>
+    const qtyValue = document.querySelector('.qty-value');
+    document.querySelector('.qty-minus').addEventListener('click', () => qtyValue.textContent = Math.max(1, parseInt(qtyValue.textContent) - 1));
+    document.querySelector('.qty-plus').addEventListener('click', () => qtyValue.textContent = parseInt(qtyValue.textContent) + 1);
+    document.querySelector('.favorite-btn').addEventListener('click', function() {
+      const icon = this.querySelector('.material-symbols-outlined');
+      const filled = icon.style.fontVariationSettings === "'FILL' 1" || icon.style.fontVariationSettings === "FILL 1";
+      icon.style.fontVariationSettings = filled ? "'FILL' 0" : "'FILL' 1";
+      this.style.color = filled ? '' : '#dc2626';
+    });
+  </script>
+</body>
+</html>
